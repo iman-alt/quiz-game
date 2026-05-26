@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the capital of Kenya?",
+    "options": ["Mombasa", "Nairobi", "Kisumu", "Nakuru"],
+    "answer": 2
+  },
+  {
+    "question": "Which data structure uses LIFO order?",
+    "options": ["Queue", "Stack", "Linked List", "Tree"],
+    "answer": 2
+  },
+  {
+    "question": "What does CPU stand for?",
+    "options": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Core Processing Unit"],
+    "answer": 1
+  },
+  {
+    "question": "Which language is used for Android development?",
+    "options": ["Swift", "Kotlin", "Ruby", "PHP"],
+    "answer": 2
+  },
+  {
+    "question": "What is the time complexity of binary search?",
+    "options": ["O(n)", "O(n²)", "O(log n)", "O(1)"],
+    "answer": 3
+  },
+  {
+    "question": "Which river is the longest in Africa?",
+    "options": ["Congo", "Niger", "Zambezi", "Nile"],
+    "answer": 4
+  },
+  {
+    "question": "What does HTML stand for?",
+    "options": ["Hyper Text Markup Language", "High Tech Modern Language", "Hyper Transfer Markup Language", "Home Tool Markup Language"],
+    "answer": 1
+  },
+  {
+    "question": "Which sorting algorithm has the best average time complexity?",
+    "options": ["Bubble Sort", "Insertion Sort", "Quick Sort", "Selection Sort"],
+    "answer": 3
+  }
+]
